@@ -36,7 +36,7 @@ public abstract class SimpleProgressBarListener {
         
     };
     
-    public void <b>started</b>() {
+    public void started() {
         System.out.format("# Started: %s@%s\n", className,  hashCode());                
     }
     
