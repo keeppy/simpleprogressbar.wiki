@@ -69,4 +69,4 @@ SimpleProgressBar simpleProgressBar = new SimpleProgressBar(shell, SWT.NONE, new
 3. Run Java Application : com.keeppy.controls.SimpleProgressBarExample.
 ```
 ### Demo Screen
-
+[Demo](https://user-images.githubusercontent.com/20672056/128159959-387f9dd0-65c5-4d1e-8a31-7c756cdc5f7d.png)
