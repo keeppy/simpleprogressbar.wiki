@@ -68,8 +68,8 @@ SimpleProgressBar simpleProgressBar = new SimpleProgressBar(shell, SWT.NONE, new
 2. Run Maven update.
 3. Run Java Application : com.keeppy.controls.SimpleProgressBarExample.
 ```
-###
-![Goto WindowBuilderPro](https://www.eclipse.org/windowbuilder/download.php)
+### Download WindowBuilderPro
+[Goto WindowBuilderPro](https://www.eclipse.org/windowbuilder/download.php)
 
 ### Demo Screen
 
