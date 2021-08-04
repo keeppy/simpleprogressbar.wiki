@@ -72,7 +72,7 @@ SimpleProgressBar simpleProgressBar = new SimpleProgressBar(shell, SWT.NONE, new
 [Goto Eclipse Download](https://www.eclipse.org/downloads/packages/)
 
 ### Download WindowBuilderPro
-[Goto WindowBuilderPro Download](https://www.eclipse.org/windowbuilder/download.php)
+[Goto WindowBuilderPro Download](https://www.eclipse.org/windowbuilder/download.php) <br/>
 If you've already installed **Eclipse IDE for RCP and RAP Developers**, this step isn't required.
 
 ### Demo Screen
