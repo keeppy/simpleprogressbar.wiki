@@ -68,8 +68,12 @@ SimpleProgressBar simpleProgressBar = new SimpleProgressBar(shell, SWT.NONE, new
 2. Run Maven update.
 3. Run Java Application : com.keeppy.controls.SimpleProgressBarExample.
 ```
+### Download **Eclipse IDE for RCP and RAP Developers**
+[Goto Eclipse Download](https://www.eclipse.org/downloads/packages/)
+
 ### Download WindowBuilderPro
-[Goto WindowBuilderPro](https://www.eclipse.org/windowbuilder/download.php)
+[Goto WindowBuilderPro Download](https://www.eclipse.org/windowbuilder/download.php)
+If you've already installed **Eclipse IDE for RCP and RAP Developers**, this step isn't required.
 
 ### Demo Screen
 
