@@ -24,7 +24,7 @@ Welcome to the simpleprogressbar wiki!
     progressBar.setSelection()..
 ```
 
-### Using callback 
+### Callback 
 SimpleProgressBar notifies these following events:
 **started**, **progress** and **completed** with SimpleProgressBarListener
 ```
@@ -51,4 +51,14 @@ public abstract class SimpleProgressBarListener {
 
 ```
 
-
+### Callback example
+```
+SimpleProgressBar simpleProgressBar = new SimpleProgressBar(shell, SWT.NONE, new SimpleProgressBarListener() {
+	@Override
+	public void completed() {
+		System.out.println("Completed: " + simpleProgressBar.hashCode());                
+		simpleProgressBar.reset();
+	}
+});
+        
+```
