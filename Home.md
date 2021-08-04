@@ -1,9 +1,9 @@
-# Dev. guide.
+# SWT Custom Progress Bar Example.
 Welcome to the simpleprogressbar wiki!
 
 ## How to
 ### Basic Usage
-   Simply replace ProgressBar with SimpleProgressBar
+   Simply replace SWT ProgressBar with SimpleProgressBar
 
 #### FROM
 ```
