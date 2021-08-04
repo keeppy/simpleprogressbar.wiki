@@ -2,11 +2,12 @@
 Welcome to the simpleprogressbar wiki!
 
 ## How to
+### Basic Usage
    Simply replace ProgressBar with SimpleProgressBar
 
-### FROM
+#### FROM
 ```
-    ProgressBar progressBar = new ProgressBar(shell, SEQ.NONE);
+    ProgressBar progressBar = new ProgressBar(shell, SWT.NONE);
     .
     .
     progressBar.setSelection(...)
@@ -14,9 +15,9 @@ Welcome to the simpleprogressbar wiki!
 
 ```
 
-### TO
+#### TO
 ```
-    SimpleProgressBar progressBar = new SimpleProgressBar(shell, SEQ.NONE);
+    SimpleProgressBar progressBar = new SimpleProgressBar(shell, SET.NONE);
     .
     .
     progressBar.setSelection(...)
