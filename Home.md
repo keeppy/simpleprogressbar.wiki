@@ -70,7 +70,4 @@ SimpleProgressBar simpleProgressBar = new SimpleProgressBar(shell, SWT.NONE, new
 ```
 ### Demo Screen
 
-<img src="https://user-images.githubusercontent.com/20672056/128159959-387f9dd0-65c5-4d1e-8a31-7c756cdc5f7d.png" width="60%" height="60%" />
-
-![Demo Screen](https://user-images.githubusercontent.com/20672056/128159959-387f9dd0-65c5-4d1e-8a31-7c756cdc5f7d.png){:width="400px" height:="100px"}
-
+<img src="https://user-images.githubusercontent.com/20672056/128159959-387f9dd0-65c5-4d1e-8a31-7c756cdc5f7d.png" alt="Demo Screen" width="60%" height="60%" />
