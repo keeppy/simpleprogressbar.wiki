@@ -69,7 +69,7 @@ SimpleProgressBar simpleProgressBar = new SimpleProgressBar(shell, SWT.NONE, new
 3. Run Java Application : com.keeppy.controls.SimpleProgressBarExample.
 ```
 
-### Download & Install WindowBuilderPro
+### Download & Install Eclipse, WindowBuilderPro
 [Goto WindowBuilderPro Download](https://www.eclipse.org/windowbuilder/download.php)
 
 
