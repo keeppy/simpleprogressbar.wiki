@@ -24,9 +24,9 @@ Welcome to the simpleprogressbar wiki!
     progressBar.setSelection()..
 ```
 
-### Using callback event from SimpleProgressBar
-SimpleProgressBar notifies these follwing events 
-start, progress and completed with SimpleProgressBarListener
+### Using callback 
+SimpleProgressBar notifies these following events:
+**started**, **progress **and **completed **with SimpleProgressBarListener
 ```
 public abstract class SimpleProgressBarListener {
     
@@ -36,15 +36,15 @@ public abstract class SimpleProgressBarListener {
         
     };
     
-    public void started() {
+    public void **started**() {
         System.out.format("# Started: %s@%s\n", className,  hashCode());                
     }
     
-    public void progress(ProgressData progressData) {
+    public void **progress**(ProgressData progressData) {
         System.out.format("# Progress: %s@%s %s\n", className, hashCode(), progressData);                
     }
     
-    public void completed() {
+    public void **completed**() {
         System.out.format("# Completed: %s@%s\n", className,  hashCode());                
     }
 }
