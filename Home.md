@@ -64,7 +64,7 @@ SimpleProgressBar simpleProgressBar = new SimpleProgressBar(shell, SWT.NONE, new
 
 ## Running Demo Application
 ```
-1. Clone project. (on Eclipse IDE)
+1. Clone this project. (on the Eclipse IDE with WindowBuilderPro plugin) ![Goto](https://www.eclipse.org/windowbuilder/download.php)
 2. Run Maven update.
 3. Run Java Application : com.keeppy.controls.SimpleProgressBarExample.
 ```
