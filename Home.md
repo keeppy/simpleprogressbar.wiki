@@ -54,11 +54,10 @@ public abstract class SimpleProgressBarListener {
 ### Callback example
 ```
 SimpleProgressBar simpleProgressBar = new SimpleProgressBar(shell, SWT.NONE, new SimpleProgressBarListener() {
-	@Override
-	public void completed() {
-		System.out.println("Completed: " + simpleProgressBar.hashCode());                
-		simpleProgressBar.reset();
-	}
-});
-        
+    @Override
+    public void completed() {
+        System.out.println("Completed: " + simpleProgressBar.hashCode());                
+        simpleProgressBar.reset();
+    }
+});            
 ```
