@@ -61,3 +61,12 @@ SimpleProgressBar simpleProgressBar = new SimpleProgressBar(shell, SWT.NONE, new
     }
 });            
 ```
+
+## Running Demo Application
+```
+1. Clone project. (on Eclipse IDE)
+2. Run Maven update.
+3. Run Java Application : com.keeppy.controls.SimpleProgressBarExample.
+```
+### Demo Screen
+
